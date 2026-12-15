@@ -7,9 +7,29 @@ This page is a VERY EARLY STATE.
 A more in-depth version of this page (with images) is being made and will replace this current page once it is finished.
 ====
 [IMPORTANT]
+=====
+This page goes over how to connect a Wwise project to the modkit, NOT how to connect Wwise as a whole to the modkit. To connect Wwise as a whole to the modkit, please go to the:
+
+:tabs-sync-option:
+
+[tabs,sync-group-id=platform]
 ====
-This page goes over how to connect a Wwise project to the modkit, NOT how to connect Wwise as a whole to the modkit. To connect Wwise as a whole to the modkit, please go to the https://payday3-modding.github.io/Documentation/payday3-modding/getting-started/wwise-setup.html[Set Up Wwise] page.
+Windows::
++
+--
+xref:getting-started:wwise-setup.adoc[Set Up Wwise] page.
+
+--
+
+Linux::
++
+--
+xref:getting-started:wine-wwise-setup.adoc[Set Up Wwise] and xref:getting-started:wine-setup-project.adoc#_complete_the_wwise_thirdparty_setup[Complete the Wwise ThirdParty setup] pages.
+
+--
 ====
+
+=====
 
 == Create a Project
 
@@ -24,7 +44,7 @@ In the Audiokinetic Launcher:
 
 You have created a Wwise project!
 
-[IMPORTANT]
+[NOTE]
 ====
 You will most likely get a popup talking about no valid license key being found. This is harmless unless you make a lot of Wwise stuff. Just click close on the popup and it'll go away.
 ====
@@ -55,6 +75,11 @@ Now, after changing the settings of the Wwise project and still being inside it:
 . Click on "Generate All"
 
 This will generate a blank Soundbank along with the "GeneratedSoundBanks" folder.
+
+[IMPORTANT]
+====
+Do not use the `Generate Soundbanks...` button within the Unreal Editor/modkit project.
+====
 
 == Connecting Project to Modkit
 

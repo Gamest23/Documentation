@@ -51,7 +51,7 @@ This keeps the editor's view of the game's cooked assets aligned with the curren
 
 === 2. Generate a fresh JMAP
 
-Run `GenerateJMAP.bat` against a clean running PAYDAY 3 instance with no mods or UE4SS active.
+Run `GenerateJMAP.bat` or `Linux-GenerateJmap.sh` against a clean running PAYDAY 3 instance with no mods or UE4SS active.
 
 Make sure the resulting current JMAP is available in:
 
