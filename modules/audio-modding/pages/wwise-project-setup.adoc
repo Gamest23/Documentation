@@ -76,11 +76,6 @@ Now, after changing the settings of the Wwise project and still being inside it:
 
 This will generate a blank Soundbank along with the "GeneratedSoundBanks" folder.
 
-[IMPORTANT]
-====
-Do not use the `Generate Soundbanks...` button within the Unreal Editor/modkit project.
-====
-
 == Connecting Project to Modkit
 
 This is the easiest part if you know what you're doing, or hardest if you don't know.
@@ -91,6 +86,11 @@ This is the easiest part if you know what you're doing, or hardest if you don't 
 . Click on "Integration Settings" under the "Wwise" catagory
 . In the "Wwise Project Path" part, put in the path to your project + the .wproj file of the project (which should be at "WwiseProjects/(PROJECTNAME)/PROJECTNAME.wproj
 . In the "Root Output Path", put the path of the "GeneratedSoundBanks" folder (which should be at "WwiseProjects/(PROJECTNAME)/GeneratedSoundbanks"
-. Finally, in the editor top bar, click on "Window", then "Wwise Browser", then click on "Generate SoundBanks..."
+. Finally, in the editor top bar, click on "Window", then "Wwise Browser"
+
+[IMPORTANT]
+====
+Do not use the `Generate Soundbanks...` button within the Wwise Browser, always do it within Wwise itself.
+====
 
 Congrats, you've connected the modkit to your Wwise project!

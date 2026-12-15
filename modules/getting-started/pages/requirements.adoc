@@ -62,17 +62,15 @@ Linux::
 --
 [IMPORTANT]
 ====
-These steps will not consider: 
+. "Immutable" Linux Distros, such as Bazzite or SteamOS, are not considered.
 
-. "Immutable" Linux Distros, such as Bazzite or SteamOS. 
+. ARM64/AArch64 processors are not considered.
 
-. ARM64/AArch64 processors.
+. These instructions were written and tested with CachyOS, an Arch based Distro. Steps are provided for Ubuntu and Fedora, though have loose testing.
 
-These instructions were written and tested with CachyOS, and Arch based Distro. Steps are provided for Ubuntu and Fedora, though have loose testing.
+. You *must* follow these steps from beginning to end, *do not* skip through pages/steps.
 
-You *must* follow these steps from beginning to end, *do not* skip through pages/steps.
-
-Nvidia GPU/Vulkan support is *experimental* and has not been tested thoroughly.
+. Nvidia GPU/Vulkan support is *experimental* and has not been tested thoroughly.
 ====
 
 Next: xref:wine-setup.adoc[Set Up Wine]
