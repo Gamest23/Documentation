@@ -4,6 +4,24 @@ The modkit contains the PAYDAY 3 development project and the tooling used to aut
 
 In these guides, `<ModkitRoot>` means the folder containing `PAYDAY3.uproject`.
 
+== Install Git (for windows/wine)
+
+Install the https://git-scm.com/install/windows[Windows version of Git] into your WinePrefix (replacing the `<.exe FILE>` with the downloaded file):
+
+[,sh]
+----
+wine <.exe FILE>
+----
+
+You can add the .exe directory by dragging and dropping the file onto the terminal.
+
+Installing it is just as easy as keep clicking Next until it's installed.
+
+[IMPORTANT]
+====
+The scripts included with the modkit project uses the windows version of Git, do not use the linux native version of Git.
+====
+
 == Install the project
 
 Open the https://github.com/PAYDAY3-Modding/PD3-Modkit[Modkit GitHub repository^].
@@ -13,23 +31,39 @@ You can either:
 :tabs-sync-option:
 
 [tabs,sync-group-id=modkitinstall]
-====
+=====
 Clone::
 +
 --
-. [.line-through]#Clone the repository to the wine's root `C:\` drive.#
+[IMPORTANT]
+====
+Do not use Linux's version of Git, you need to install the https://git-scm.com/install/windows[Windows version of Git] into your WinePrefix.
+
+====
+
+. Clone the repository to the wine's root `C:\` drive.
 
 [,sh]
 ----
-git -C $HOME/.wine/drive_c/ clone https://github.com/PAYDAY3-Modding/PD3-Modkit
+cd ~/.wine/drive_c
+----
+
+[,sh]
+----
+WINEDEBUG=fixme-all wine cmd /c git clone https://github.com/PAYDAY3-Modding/PD3-Modkit
 ----
 
 [start=2]
-. [.line-through]#Fork it and clone your fork to the wine's root `C:\` drive.#
+. Fork it and clone your fork to the wine's root `C:\` drive.
 
 [,sh]
 ----
-git -C $HOME/.wine/drive_c/ clone <YOUR GITHUB FORK URL>
+cd ~/.wine/drive_c
+----
+
+[,sh]
+----
+WINEDEBUG=fixme-all wine cmd /c git clone <YOUR GITHUB FORK URL>
 ----
 
 --
@@ -46,13 +80,13 @@ Choose *Code > Download ZIP* and extract the project to the wine's root `C:\` dr
 You can add the .zip directory by dragging and dropping the file onto the terminal.
 
 --
-====
+=====
 
 image::installmodkit-navigation.png[Modkit repository with the Code menu open and Download ZIP visible, width=800]
 
 [WARNING]
 ====
-Downloading the project as a ZIP may cause issues with the modkit updater. [.line-through]#Cloning the repository or your fork is recommended.#
+Downloading the project as a ZIP may cause issues with the modkit updater. Cloning the repository or your fork is recommended.
 ====
 
 == Complete the Wwise `ThirdParty` setup
@@ -375,7 +409,7 @@ Run this script in your Distro's terminal, and go through the prompts.
 xref:getting-started:wine-setup-project.adoc#_complete_the_wwise_thirdparty_setup[Wwise ThirdParty] setup is necessary for the project to be built. Without it, the Project will refuse to be built.
 ====
 
-== Creating a Desktop Shortcut
+== Create a Desktop Shortcut
 
 Start with: 
 
@@ -477,9 +511,9 @@ Then do:
 chmod +x "$HOME/Desktop/PAYDAY3 Modkit.desktop"
 ----
 
-== Configure the PAYDAY 3 Cooked Editor
-
 If everything was done properly, you should now be able to open the project with the newly created shortcut.
+
+== Configure the PAYDAY 3 Cooked Editor
 
 On the first boot, it'll prompt for the location of your PAYDAY 3 installation and the AES key. For the location of your PAYDAY 3 installation, set the drive letter at the start with `Z:\` and point to your install directly. The AES key is the same from setting up FModel:
 

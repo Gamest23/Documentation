@@ -30,6 +30,7 @@ Linux::
 * The custom PAYDAY 3 Unreal Engine {pd3-engine-version} editor build used by the modkit.
 * Visual Studio 2022 Community.
 * Powershell. (linux version)
+* Git (windows version)
 * Rust.
 * The PAYDAY 3 modkit project.
 * https://fmodel.app/[FModel] for browsing the installed game archives and extracting setup data.
