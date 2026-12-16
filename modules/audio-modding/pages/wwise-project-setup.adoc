@@ -7,9 +7,29 @@ This page is a VERY EARLY STATE.
 A more in-depth version of this page (with images) is being made and will replace this current page once it is finished.
 ====
 [IMPORTANT]
+=====
+This page goes over how to connect a Wwise project to the modkit, NOT how to connect Wwise as a whole to the modkit. To connect Wwise as a whole to the modkit, please go to the:
+
+:tabs-sync-option:
+
+[tabs,sync-group-id=platform]
 ====
-This page goes over how to connect a Wwise project to the modkit, NOT how to connect Wwise as a whole to the modkit. To connect Wwise as a whole to the modkit, please go to the https://payday3-modding.github.io/Documentation/payday3-modding/getting-started/wwise-setup.html[Set Up Wwise] page.
+Windows::
++
+--
+xref:getting-started:wwise-setup.adoc[Set Up Wwise] page.
+
+--
+
+Linux::
++
+--
+xref:getting-started:wine-wwise-setup.adoc[Set Up Wwise] and xref:getting-started:wine-setup-project.adoc#_complete_the_wwise_thirdparty_setup[Complete the Wwise ThirdParty setup] pages.
+
+--
 ====
+
+=====
 
 == Create a Project
 
@@ -24,7 +44,7 @@ In the Audiokinetic Launcher:
 
 You have created a Wwise project!
 
-[IMPORTANT]
+[NOTE]
 ====
 You will most likely get a popup talking about no valid license key being found. This is harmless unless you make a lot of Wwise stuff. Just click close on the popup and it'll go away.
 ====
@@ -66,6 +86,11 @@ This is the easiest part if you know what you're doing, or hardest if you don't 
 . Click on "Integration Settings" under the "Wwise" catagory
 . In the "Wwise Project Path" part, put in the path to your project + the .wproj file of the project (which should be at "WwiseProjects/(PROJECTNAME)/PROJECTNAME.wproj
 . In the "Root Output Path", put the path of the "GeneratedSoundBanks" folder (which should be at "WwiseProjects/(PROJECTNAME)/GeneratedSoundbanks"
-. Finally, in the editor top bar, click on "Window", then "Wwise Browser", then click on "Generate SoundBanks..."
+. Finally, in the editor top bar, click on "Window", then "Wwise Browser"
+
+[IMPORTANT]
+====
+Do not use the `Generate Soundbanks...` button within the Wwise Browser, always do it within Wwise itself.
+====
 
 Congrats, you've connected the modkit to your Wwise project!
