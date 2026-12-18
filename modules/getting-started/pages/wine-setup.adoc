@@ -91,24 +91,28 @@ image::WineYDrive.png[]
 
 Ensure you click Apply, then close the config window.
 
+Then enter:
+
+[,sh]
+----
+wine reg add 'HKCU\Software\Microsoft\Avalon.Graphics' /v DisableHWAcceleration /t REG_DWORD /d 1 /f
+----
+
+To fix potential black/blank windows appearing along the process.
+
 == Winetricks
 
 Enter and install the following:
 
 [,sh]
 ----
-winetricks corefonts dxvk d3dcompiler_47 vkd3d vcrun2022 dotnet35 dotnet35sp1 dotnet40 dotnet48 && winecfg -v win10
+sudo winetricks --self-update
 ----
 
-Some of the installers may fail, this is fine. Just run the command again, and it'll most likely succeed. If it doesn't, remove the dependency that is failing from the command.
-
-."Why are we installing older versions of dotnet first?"
-[%collapsible]
-====
-Installing in this specific order will ensure that proper registry values are created, Wwise and Visual Studio 2022 uses these values to check if dotnet48 is installed. Whether this information is correct or not, this has been the most reliable way of ensuring applications see dotnet48.
-
-'''
-====
+[,sh]
+----
+winetricks corefonts dxvk d3dcompiler_47 vkd3d vcrun2022 dotnet48 dotnetdesktop10 && winecfg -v win10
+----
 
 == winmetadata
 

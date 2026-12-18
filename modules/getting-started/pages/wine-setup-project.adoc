@@ -198,6 +198,32 @@ You do not need to extract the game's cooked assets into the modkit `Content` di
 
 Make sure `AssetRegistry.bin` comes from the same PAYDAY 3 version that you intend to mod.
 
+== Permissions and Scripts
+
+By default, scripts provided by the project cannot run on its own due to security reason. To give them permission to open/run, run this command:
+
+[tabs,sync-group-id=modkitinstall]
+=====
+Clone::
++
+--
+[,sh]
+----
+chmod +x $HOME/.wine/drive_c/PD3-Modkit/Linux-Build-PD3Modkit.sh && chmod +x $HOME/.wine/drive_c/PD3-Modkit/Linux-GenerateJmap.sh && chmod +x $HOME/.wine/drive_c/PD3-Modkit/Linux-JukeboxSetup.sh
+----
+
+--
+Download Zip::
++
+--
+[,sh]
+----
+chmod +x $HOME/.wine/drive_c/PD3-Modkit-main/Linux-Build-PD3Modkit.sh && chmod +x $HOME/.wine/drive_c/PD3-Modkit-main/Linux-GenerateJmap.sh && chmod +x $HOME/.wine/drive_c/PD3-Modkit-main/Linux-JukeboxSetup.sh
+----
+
+--
+=====
+
 == Generate the JMAP
 
 The JMAP is generated from the *running game*, not from `AssetRegistry.bin`.
@@ -479,7 +505,7 @@ Then do:
 
 [,sh]
 ----
-chmod +x $HOME/bin/UnrealProject.sh
+chmod +x $HOME/bin/PD3Modkit.sh
 ----
 
 To make a desktop file:
