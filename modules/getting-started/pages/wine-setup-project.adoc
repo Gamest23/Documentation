@@ -70,6 +70,11 @@ WINEDEBUG=fixme-all wine cmd /c git clone <YOUR GITHUB FORK URL>
 Download Zip::
 +
 --
+[WARNING]
+====
+Downloading the project as a ZIP may cause issues with the modkit updater. Cloning the repository or your fork is recommended.
+====
+
 Choose *Code > Download ZIP* and extract the project to the wine's root `C:\` drive:
 
 [,sh]
@@ -83,11 +88,6 @@ You can add the .zip directory by dragging and dropping the file onto the termin
 =====
 
 image::installmodkit-navigation.png[Modkit repository with the Code menu open and Download ZIP visible, width=800]
-
-[WARNING]
-====
-Downloading the project as a ZIP may cause issues with the modkit updater. Cloning the repository or your fork is recommended.
-====
 
 == Complete the Wwise `ThirdParty` setup
 
