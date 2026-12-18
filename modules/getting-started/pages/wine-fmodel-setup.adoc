@@ -18,22 +18,6 @@ Use https://fmodel.app/[FModel] to browse PAYDAY 3's game archives, inspect asse
 
 FModel needs two things to read PAYDAY 3 assets: the AES key to unlock the encrypted archives, and a compatible mappings file to read the data inside many assets.
 
-== Install DotNetDesktop10
-
-Open a new terminal, and enter: 
-
-[,sh]
-----
-sudo winetricks --self-update
-----
-
-[,sh]
-----
-winetricks dotnetdesktop10
-----
-
-Go through the installers as usual.
-
 == Install FModel
 
 Download the current version of https://fmodel.app/[FModel].

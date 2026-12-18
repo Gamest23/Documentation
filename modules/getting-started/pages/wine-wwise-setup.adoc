@@ -89,6 +89,8 @@ wine 'C:\Audiokinetic\Wwise Launcher.exe'
 
 Once opened, top right there's a "Sign in" button. Clicking on it should open your default web browser.
 
+If you see a window pop-up that says something similar to "The program reg.exe has encountered a serious problem", you can just close that window and not worry about it.
+
 Sign in as usual.
 
 When you meet the page that says: "Welcome Back!" *do not close it*
@@ -103,7 +105,12 @@ With Firefox, go to the `Console` tab. There should be a "Prevented navigation t
 
 image::WineWwiseURL.png[width=800]
 
-The process may be similar with Chromium based browsers.
+That `"ak-launcher://signIn?code= "` URL is `<YOUR URL>`
+
+[WARNING]
+====
+The process may not work with Chromium based web browsers.
+====
 
 '''
 
@@ -265,7 +272,7 @@ Then do:
 
 [,sh]
 ----
-chmod +x "$HOME/Desktop/Wwise PAYDAY3 Project.desktop"
+chmod +x "$HOME/Desktop/Wwise 2023.1.15.desktop"
 ----
 
 '''
